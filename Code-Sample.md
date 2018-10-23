@@ -2,7 +2,7 @@
 ```
 kyu#
 {
-    function factorial is
+    function factorial a is
         f is 1
         forever
             given a <= 1
