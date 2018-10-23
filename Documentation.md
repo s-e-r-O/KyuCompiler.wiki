@@ -1,15 +1,29 @@
-# Welcome to the KyuCompiler wiki!
+# Syntax
 
-## Syntax:
-### Start: 
-KYU#
-{
-  instructions
-}
+## Start:
+`kyu#\
+{\
+instructions\
+}`
+***
 
-eg.
-KYU#
-{
-   x is ‘x’
-}
+## Declaration:
 
+***
+
+## Arithmetic Operations:
+
+***
+
+
+## Bifurcation:
+
+***
+
+## Loop:
+
+***
+
+## Method Declaration:
+
+***
